@@ -9,6 +9,24 @@ O jogo foi inspirado na famosa série **Breaking Bad (2008)** e conta com vário
 O protagonista chamado Matheus se encontra com Walter White e eles fazem diversas missões durante todo o jogo. Inicialmente, Walter pede para Matheus coletar os itens (máscara, frasco químico e traje de proteção) e colocá-los na van. Feito isso, White e o protagonista partem para o laboratório, onde se encontram com Gus que os avisa que precisamos sair de lá em 50 segundos, por meio do religamento da luz, feito com a resolução de um puzzle sobre a ordem correta de ativação de três máquinas. Ao conseguir fugir do laboratório, como fase final, Matheus se encontra com Saul e há um confronto em frente ao restaurante do Gus, onde o protagonista deve enfrentar vários inimigos.
 
 ## Recursos
+- Cenários com vários detalhes que fazem referências à série;
+- Easter eggs;
+- Movimentação do personagem via teclado e movimentação da câmera via mouse;
+- Menu com várias opções;
+- Áudios para diversas situações, como andar e coletar itens;
+- Fase de encontrar objetos encondidos;
+- Fase que possui um puzzle inteligente que deve ser solucionado rapidamente;
+- Fase que possui um confronto;
+- Animação de objetos, por meio de transformações geométricas;
+- Diálogos com vários personagens;
+- Cutscenes;
+- Telas de vitória e de derrota;
+- Sistema de iluminação usando o modelo de Phong;
+- Objetos 3D carregados a partir de arquivos OBJ;
+- Colisões com muitos objetos;
+- Movimentação de uma fonte de luz;
+- Objetos com textura e com cor sólida;
+- Movimentação da câmera com projeção perspectiva.
 
 ## Requisitos
 Abaixo, segue uma tabela que mostra os requisitos do trabalho e como eles foram cumpridos.
