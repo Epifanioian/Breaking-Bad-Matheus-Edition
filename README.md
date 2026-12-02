@@ -39,7 +39,7 @@ Abaixo, segue uma tabela que mostra os requisitos do trabalho e como eles foram 
 |Sistema de iluminação utilizando o modelo de reflexão de Phong|O modelo de reflexão de Phong foi utilizado, contendo as componentes ambiente, difusa e especular da iluminação|
 |Movimentação de pelo menos uma fonte de luz|O alarme da luz se movimentando no teto do laboratório enquanto a energia não está restaurada é um exemplo de movimento de uma fonte de luz|
 |Pelo menos um objeto animado por meio de transformações geométricas|O ventilador e as portas do elevador da fase 2 são exemplos de objetos animados por meio de transformações geométricas|
-|Pelo menos um objeto com textura|dhh|
+|Pelo menos um objeto com textura|Walter White, Saul, Gus e a bancada com uma pia no laboratório são exemplos de objetos com textura|
 |Pelo menos um objeto com cor sólida|Pode-se citar as três máquinas da fase 2 como objetos com cor sólida|
 |Tipo de câmera livre (primeira ou terceira pessoa), desde que haja movimentação pelo ambiente|O jogo foi feito em primeira pessoa e o protagonista consegue se movimentar, livremente, pelo ambiente|
 |O jogo deve conter objetos 3D carregados a partir de arquivos OBJ|O jogo contém vários objetos 3D carregados a partir de arquivos OBJ, como o Walter White (tanto da fase 1, como da fase 2), a Van e o restaurante da fase 3|
