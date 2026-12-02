@@ -84,6 +84,17 @@ Trabalho 2 - Computação Gráfica/
 ├── README.md
 ├── math.js
 ├── Breaking Bad_files/
+│   ├── CameraMouse.js
+│   ├── Cenario1.js
+│   ├── Cenario2.js
+│   ├── Cenario3.js
+│   ├── Cutscenes.js
+│   ├── Dialogos.js
+│   ├── DialogosLab.js
+│   ├── Menu.js
+│   ├── ModelosOBJ.js
+│
+
 
 ```
 
