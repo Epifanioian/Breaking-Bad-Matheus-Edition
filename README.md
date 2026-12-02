@@ -2,6 +2,7 @@
 
 ## Apresentação
 O trabalho consiste em jogo 3D feito com WebGL, por meio das linguagens JavaScript, HTML e CSS. O jogo explora diversos conceitos da Computação Gráfica 3D, como animações com transformações geométricas, modelo de reflexão de Phong, objetos com textura e com cor sólida, interação via teclado e mouse, uso de Math.js, objetos 3D carregados a partir de arquivos OBJ etc. Em síntese, o jogo foi projetado para aplicar os conceitos estudados na disciplina.
+
 O jogo foi inspirado na famosa série Breaking Bad (2008)
 
 ## História
