@@ -18,7 +18,7 @@ Abaixo, segue uma tabela que mostra os requisitos do trabalho e como eles foram 
 |Movimentação de câmera com projeção perspectiva|huhdu|
 |Sistema de iluminação utilizando o modelo de reflexão de Phong|gsgh|
 |Movimentação de pelo menos uma fonte de luz|hugyg|
-|Pelo menos um objeto animado por meio de transformações geométricas|jhfuiei|
+|Pelo menos um objeto animado por meio de transformações geométricas|O ventilador e as portas do elevador da fase 2 são exemplos de objetos animados por meio de transformações geométricas|
 |Pelo menos um objeto com textura|dhh|
 |Pelo menos um objeto com cor sólida|dygdh|
 |Tipo de câmera livre (primeira ou terceira pessoa), desde que haja movimentação pelo ambiente|ygfhfsh|
