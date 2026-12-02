@@ -21,4 +21,4 @@
 ## Organização do Projeto
 
 ## Voltar ao Início
-[⬆ Voltar ao topo](#top)
+<p al ign="right"><a href="#top">Voltar ao topo</a></p>
