@@ -8,6 +8,8 @@ O trabalho consiste em jogo 3D feito com WebGL, por meio das linguagens JavaScri
 ## Recursos
 
 ## Requisitos
+Abaixo, segue uma tabela que mostra os requisitos do trabalho e como eles foram cumpridos.
+
 <div align="center">
 
 |Requisito|Como foi cumprido|
@@ -23,6 +25,8 @@ O trabalho consiste em jogo 3D feito com WebGL, por meio das linguagens JavaScri
 |É obrigatória a implementação própria de um leitor de arquivos OBJ|jnjf|
 
 </div>
+
+## Aviso
 
 ## Menu
 
