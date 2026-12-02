@@ -63,6 +63,8 @@ Abaixo, segue uma tabela que mostra os requisitos do trabalho e como eles foram 
 |<kbd>D</kbd>|Andar para direita|
 |<kbd>E</kbd>|Interagir|
 |<kbd>MOUSE</kbd>|Movimentar a cabeça|
+|<kbd>ENTER</kbd>|Avançar diálogos e cutscenes|
+|<kbd>ESC</kbd>|Fechar anotações e diálogos|
 
 </div>
 
