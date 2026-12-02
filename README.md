@@ -11,6 +11,9 @@
 ## Menu
 
 ## Controles
+|Controle|Ação|
+|:---:|---:|
+<kbd>W</kbd>|Andar para frente
 
 ## Fase 1
 
