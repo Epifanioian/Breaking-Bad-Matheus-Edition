@@ -14,7 +14,7 @@ Abaixo, segue uma tabela que mostra os requisitos do trabalho e como eles foram 
 <div align="center">
 
 |Requisito|Como foi cumprido|
-|:---|:---:|
+|:---:|:---:|
 |Movimentação de câmera com projeção perspectiva|huhdu|
 |Sistema de iluminação utilizando o modelo de reflexão de Phong|gsgh|
 |Movimentação de pelo menos uma fonte de luz|hugyg|
