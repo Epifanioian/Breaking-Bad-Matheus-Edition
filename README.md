@@ -93,7 +93,7 @@ Trabalho 2 - Computação Gráfica/
 │   ├── DialogosLab.js
 │   ├── Menu.js
 │   └── ModelosOBJ.js
-│
+├── modelos/
 
 
 ```
