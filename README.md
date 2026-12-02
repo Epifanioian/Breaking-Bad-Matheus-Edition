@@ -29,7 +29,7 @@ Abaixo, segue uma tabela que mostra os requisitos do trabalho e como eles foram 
 
 </div>
 
-## Aviso
+**NÃO** foram utilizadas bibliotecas extras para além da captura de eventos de teclado e mouse.
 
 ## Menu
 
