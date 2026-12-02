@@ -29,7 +29,7 @@ O protagonista chamado Matheus se encontra com Walter White e eles fazem diversa
 - Movimentação da câmera com projeção perspectiva.
 
 ## Requisitos
-Abaixo, segue uma tabela que mostra os requisitos do trabalho e como eles foram cumpridos.
+Abaixo segue uma tabela que mostra os requisitos do trabalho e como eles foram cumpridos.
 
 <div align="center">
 
@@ -77,11 +77,13 @@ Abaixo, segue uma tabela que mostra os requisitos do trabalho e como eles foram 
 ## Organização do Projeto
 
 ## Tutorial de Compilação e Execução
-
+Abaixo segue o tutorial de compilação e execução.
 
 ## Link para os Slides
+Abaixo segue o link para os slides. 
 
 ## Link para o Vídeo
+Abaixo segue o link para o vídeo.
 
 ## Voltar ao Início
 <p align="center"><a href="#top">Voltar ao topo</a></p>
