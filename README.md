@@ -76,6 +76,11 @@ Abaixo segue uma tabela que mostra os requisitos do trabalho e como eles foram c
 
 ## Organização do Projeto
 
+```text
+swbshw
+
+```
+
 ## Tutorial de Compilação e Execução
 Abaixo segue o tutorial de compilação e execução.
 
