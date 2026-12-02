@@ -52,6 +52,7 @@ Abaixo segue uma tabela que mostra os requisitos do trabalho e como eles foram c
 ## Menu
 
 ## Controles
+Abaixo segue uma tabela com os controles.
 
 <div align="center">
 
@@ -75,6 +76,7 @@ Abaixo segue uma tabela que mostra os requisitos do trabalho e como eles foram c
 ## Fase 3
 
 ## Organização do Projeto
+Abaixo segue a organização do projeto.
 
 ```text
 Trabalho 2 - Computação Gráfica/
