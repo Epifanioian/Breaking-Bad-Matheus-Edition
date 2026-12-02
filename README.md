@@ -77,7 +77,11 @@ Abaixo segue uma tabela que mostra os requisitos do trabalho e como eles foram c
 ## Organização do Projeto
 
 ```text
-swbshw
+Trabalho 2 - Computação Gráfica/
+├── index.html
+├── README.md
+├── math.js
+├── Breaking Bad_files/
 
 ```
 
