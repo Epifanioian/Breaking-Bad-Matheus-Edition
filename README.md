@@ -11,6 +11,9 @@
 ## Menu
 
 ## Controles
+
+<div align="center">
+
 |Controle|Ação|
 |:---:|:---:|
 |<kbd>W</kbd>|Andar para frente|
@@ -20,7 +23,7 @@
 |<kbd>E</kbd>|Interagir|
 |<kbd>MOUSE</kbd>|Movimentar a cabeça|
 
-
+</div>
 ## Fase 1
 
 ## Fase 2
