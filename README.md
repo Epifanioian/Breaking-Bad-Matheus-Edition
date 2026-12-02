@@ -3,7 +3,7 @@
 ## Apresentação
 O trabalho consiste em jogo 3D feito com WebGL, por meio das linguagens JavaScript, HTML e CSS. O jogo explora diversos conceitos da Computação Gráfica 3D, como animações com transformações geométricas, modelo de reflexão de Phong, objetos com textura e com cor sólida, interação via teclado e mouse, uso de Math.js, objetos 3D carregados a partir de arquivos OBJ etc. Em síntese, o jogo foi projetado para aplicar os conceitos estudados na disciplina.
 
-O jogo foi inspirado na famosa série Breaking Bad (2008) e conta com vários cenários marcantes da série, como o deserto, o laboratório e o restaurante do Gus. Além disso, há vários personagens, como Walter White, Gus e Saul.
+O jogo foi inspirado na famosa série **Breaking Bad (2008)** e conta com vários cenários marcantes da série, como o deserto, o laboratório e o restaurante do Gus. Além disso, há vários personagens, como Walter White, Gus e Saul.
 
 ## História
 O protagonista chamado Matheus se encontra com Walter White e eles fazem diversas missões durante todo o jogo. Inicialmente, Walter pede para Matheus coletar os itens (máscara, frasco químico e traje de proteção) e colocá-los na van. Feito isso, White e o protagonista partem para o laboratório, onde se encontram com Gus que os avisa que precisamos sair de lá em 50 segundos, por meio do religamento da luz, feito com a resolução de um puzzle sobre a ordem correta de ativação de três máquinas. Ao conseguir fugir do laboratório, como fase final, Matheus se encontra com Saul e há um confronto em frente ao restaurante do Gus, onde o protagonista deve enfrentar vários inimigos.
