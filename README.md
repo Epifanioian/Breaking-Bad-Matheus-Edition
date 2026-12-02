@@ -12,8 +12,7 @@ O trabalho consiste em jogo 3D feito com WebGL, por meio das linguagens JavaScri
 
 |Requisito|Como foi cumprido|
 |:---:|:---:|
-|Sistema de iluminação utilizando o modelo de reflexão de
-Phong|gsgh|
+|Sistema de iluminação utilizando o modelo de reflexão de Phong|gsgh|
 
 </div>
 
