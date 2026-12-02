@@ -12,7 +12,15 @@ O trabalho consiste em jogo 3D feito com WebGL, por meio das linguagens JavaScri
 
 |Requisito|Como foi cumprido|
 |:---:|:---:|
+|Movimentação de câmera com projeção perspectiva|huhdu|
 |Sistema de iluminação utilizando o modelo de reflexão de Phong|gsgh|
+|Movimentação de pelo menos uma fonte de luz|hugyg|
+|Pelo menos um objeto animado por meio de transformações geométricas!jhfuiei|
+|Pelo menos um objeto com textura|dhh|
+|Pelo menos um objeto com cor sólida|dygdh|
+|Tipo de câmera livre (primeira ou terceira pessoa), desde que haja movimentação pelo ambiente|ygfhfsh|
+|O jogo deve conter objetos 3D carregados a partir de arquivos OBJ|bnabhd|
+|É obrigatória a implementação própria de um leitor de arquivos OBJ|jnjf|
 
 </div>
 
