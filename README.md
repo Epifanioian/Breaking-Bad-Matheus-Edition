@@ -24,6 +24,7 @@
 |<kbd>MOUSE</kbd>|Movimentar a cabeça|
 
 </div>
+
 ## Fase 1
 
 ## Fase 2
