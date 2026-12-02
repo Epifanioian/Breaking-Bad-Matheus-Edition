@@ -13,7 +13,13 @@
 ## Controles
 |Controle|Ação|
 |:---:|:---:|
-<kbd>W</kbd>|Andar para frente
+|<kbd>W</kbd>|Andar para frente|
+|<kbd>A</kbd>|Andar para esquerda|
+|<kbd>S</kbd>|Andar para trás|
+|<kbd>D</kbd>|Andar para direita|
+|<kbd>E</kbd>|Interagir|
+|<kbd>MOUSE</kbd>|Movimentar a cabeça|
+
 
 ## Fase 1
 
