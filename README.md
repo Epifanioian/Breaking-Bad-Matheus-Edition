@@ -21,7 +21,7 @@ Abaixo, segue uma tabela que mostra os requisitos do trabalho e como eles foram 
 |Pelo menos um objeto animado por meio de transformações geométricas|O ventilador e as portas do elevador da fase 2 são exemplos de objetos animados por meio de transformações geométricas|
 |Pelo menos um objeto com textura|dhh|
 |Pelo menos um objeto com cor sólida|dygdh|
-|Tipo de câmera livre (primeira ou terceira pessoa), desde que haja movimentação pelo ambiente|ygfhfsh|
+|Tipo de câmera livre (primeira ou terceira pessoa), desde que haja movimentação pelo ambiente|O jogo foi feito em primeira pessoa e o protagonista consegue se movimentar, livremente, pelo ambiente|
 |O jogo deve conter objetos 3D carregados a partir de arquivos OBJ|O jogo contém vários objetos 3D carregados a partir de arquivos OBJ, como o Walter White (tanto da fase 1, como da fase 2), a Van e o restaurante da fase 3|
 |É obrigatória a implementação própria de um leitor de arquivos OBJ|jnjf|
 
