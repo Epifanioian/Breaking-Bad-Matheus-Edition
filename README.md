@@ -128,7 +128,7 @@ Na Fase 2, o protagonista começa falando com Walter que explica que Gus quer fa
 </p>
 
 ## Fase 3
-Na Fase 3, o protagonista deve falar com Saul que o avisa que os capangas do Gus estão atrás dele, uma vez que Gus está com raiva de Matheus, pois ele ajuda o Walter na sua dominância de território. Dessa forma, o protagonista deve se defender para sobreviver aos ataques dos capangas.
+Na Fase 3, o protagonista deve falar com Saul que o avisa que os capangas do Gus estão atrás dele, uma vez que Gus está com raiva de Matheus, pois ele ajuda o Walter na sua dominância de território. Dessa forma, o protagonista deve se defender para sobreviver aos ataques dos capangas. Abaixo há figuras que mostram Saul, o restaurante do Gus, o carro Saul e os capangas de Gus. 
 
 
 
