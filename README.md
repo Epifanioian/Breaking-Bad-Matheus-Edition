@@ -75,6 +75,7 @@ Abaixo segue uma tabela com os controles.
 Na Fase 1, o protagonista, inicialmente, fala com Walter White que pede para que ele colete alguns itens perdidos no deserto. Após Matheus coletar a máscara, o traje de proteção e o frasco de laboratório e depositá-los, Walter fala para o protagonista que eles devem ir para o laboratório. Abaixo há figuras que mostram a Van, o Walter e a máscara, como também há figuras que mostram o código responsável pelo desenho do cenário e pela mecânica de coleta de itens.
 
 ## Fase 2
+Na Fase 2, o protagonista 
 
 ## Fase 3
 
