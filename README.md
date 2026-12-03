@@ -239,6 +239,8 @@ O projeto utiliza JavaScript e WebGL, portanto não necessita de compilação pr
 ## Link para os Slides
 Abaixo segue o link para os slides. 
 
+-https://drive.google.com/file/d/1iodxRHhzFwypP3JSimVDHf5QbGtQkLPW/view?usp=sharing
+
 ## Link para o Vídeo
 Abaixo segue o link para o vídeo.
 
