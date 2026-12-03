@@ -129,6 +129,34 @@ Na Fase 2, o protagonista começa falando com Walter que explica que Gus quer fa
 
 ## Fase 3
 
+
+
+
+
+
+
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/c56ac07e-d9ac-4241-8257-c54307014c49" width="700" />
+</p>
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/a2a6551d-7856-43f6-87f0-08cbb3d11abb" width="700" />
+</p>
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/c65bcbaf-cbed-49d4-8209-3f2a0bd4cd10" width="700" />
+</p>
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/a91886af-1223-4d50-9c1e-f2258d39dd08" width="700" />
+</p>
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/93c7f21c-3920-469e-98fa-144d612dd8b5" width="700" />
+</p>
+
+
 ## Organização do Projeto
 
 ```text
