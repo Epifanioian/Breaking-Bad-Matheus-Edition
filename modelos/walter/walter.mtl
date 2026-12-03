@@ -1,0 +1,80 @@
+newmtl beard
+Ns 1.788855
+Ka 1.0 1.0 1.0
+Kd 1.0 1.0 1.0
+Ks 0.5 0.5 0.5
+d 1.0
+illum 2
+map_Kd Image_1.png
+
+newmtl eyes
+Ns 1.788855
+Ka 1.0 1.0 1.0
+Kd 1.0 1.0 1.0
+Ks 0.5 0.5 0.5
+d 1.0
+illum 2
+map_Kd Image_0.png
+
+newmtl glasses
+Ns 1.788855
+Ka 1.0 1.0 1.0
+Kd 1.0 1.0 1.0
+Ks 0.5 0.5 0.5
+d 1.0
+illum 2
+map_Kd Image_8.png
+
+newmtl hands
+Ns 1.788855
+Ka 1.0 1.0 1.0
+Kd 1.0 1.0 1.0
+Ks 0.5 0.5 0.5
+d 1.0
+illum 2
+map_Kd Image_6.png
+
+newmtl head
+Ns 1.788855
+Ka 1.0 1.0 1.0
+Kd 1.0 1.0 1.0
+Ks 0.5 0.5 0.5
+d 1.0
+illum 2
+map_Kd Image_5.png
+
+newmtl material
+Ns 1.788855
+Ka 1.0 1.0 1.0
+Kd 1.0 1.0 1.0
+Ks 0.5 0.5 0.5
+d 1.0
+illum 2
+map_Kd Image_2.png
+
+newmtl material_4
+Ns 1.788855
+Ka 1.0 1.0 1.0
+Kd 1.0 1.0 1.0
+Ks 0.5 0.5 0.5
+d 1.0
+illum 2
+map_Kd Image_4.png
+
+newmtl pants
+Ns 1.788855
+Ka 1.0 1.0 1.0
+Kd 1.0 1.0 1.0
+Ks 0.5 0.5 0.5
+d 1.0
+illum 2
+map_Kd Image_3.png
+
+newmtl shoes
+Ns 1.788855
+Ka 1.0 1.0 1.0
+Kd 1.0 1.0 1.0
+Ks 0.5 0.5 0.5
+d 1.0
+illum 2
+map_Kd Image_7.png
