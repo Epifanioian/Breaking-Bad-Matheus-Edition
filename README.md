@@ -50,6 +50,7 @@ Abaixo segue uma tabela que mostra os requisitos do trabalho e como eles foram c
 **NÃO** foram utilizadas bibliotecas extras para além da captura de eventos de teclado e mouse.
 
 ## Menu
+O menu contém os seguintes botões: Jogar, Controles, História e Sair. A logo do Breaking Bad foi feita por meio de uma imagem png. As cores escolhidas para o menu são inspiradas na série. Abaixo está uma figura mostrando o menu e um outra figura mostrando um fragmento de um código mostrando como os botões são associados às funcionalidades.
 
 ## Controles
 Abaixo segue uma tabela com os controles.
