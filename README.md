@@ -66,6 +66,7 @@ Abaixo segue uma tabela com os controles.
 |<kbd>MOUSE</kbd>|Movimentar a cabeça|
 |<kbd>ENTER</kbd>|Avançar diálogos e cutscenes|
 |<kbd>ESC</kbd>|Fechar anotações e diálogos|
+|<kbd>BOTÃO DIREITO DO MOUSE</kbd>|Atirar|
 
 </div>
 
