@@ -157,7 +157,8 @@ Abaixo segue o link para os slides.
 
 ## Link para o Vídeo
 Abaixo segue o link para o vídeo.
-https://drive.google.com/file/d/1pUxNqF8a4Kek4HtU7dW1aQMdL7NoMaRO/view?usp=sharing
+
+- https://drive.google.com/file/d/1pUxNqF8a4Kek4HtU7dW1aQMdL7NoMaRO/view?usp=sharing
 
 ## Voltar ao Início
 <p align="center"><a href="#top">Voltar ao topo</a></p>
