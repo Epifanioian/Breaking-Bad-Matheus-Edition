@@ -103,6 +103,30 @@ Na Fase 1, o protagonista, inicialmente, fala com Walter White que pede para que
 ## Fase 2
 Na Fase 2, o protagonista começa falando com Walter que explica que Gus quer falar com ele, mas antes o protagonista deve ler alguns documentos na mesa. Após ler os documentos, Matheus fala com Gus e descobre que tem 50 segundos para reativar a energia do laboratório e escapar dele, a partir de um elevador. Para reativar a energia, o protagonista deve acionar as máquinas do laboratório na ordem correta, porém, para qual é a ordem, ele deve decifrar um quiz apresentado nos dois documentos, que está relacionado à ordem dos episódios da série.
 
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/adcee455-b32f-4bb1-b293-d4dffd24a25b" width="700" />
+</p>
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/65d5d97e-a6ec-42e7-8166-57bed71d2033" width="700" />
+</p>
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/309154f8-55e0-477e-a530-9f15530621e0" width="700" />
+</p>
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/69f727a0-584f-4f26-aaff-21a2ac3d84a6" width="700" />
+</p>
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/e50755e1-4ccd-4c7b-b0a1-4b4262c5d2fc" width="700" />
+</p>
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/2fd0b434-9606-4bab-a14d-d3d4d7da0f0e" width="700" />
+</p>
+
 ## Fase 3
 
 ## Organização do Projeto
