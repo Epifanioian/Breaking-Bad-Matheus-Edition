@@ -35,7 +35,7 @@ Abaixo segue uma tabela que mostra os requisitos do trabalho e como eles foram c
 
 |Requisito|Como foi cumprido|
 |:---:|:---:|
-|Movimentação de câmera com projeção perspectiva|huhdu|
+|Movimentação de câmera com projeção perspectiva|Implementação de uma câmera em primeira pessoa, com movimentação pelas teclas WASD, rotação pelo mouse e projeção em perspectiva por meio de matrizes|
 |Sistema de iluminação utilizando o modelo de reflexão de Phong|O modelo de reflexão de Phong foi utilizado, contendo as componentes ambiente, difusa e especular da iluminação|
 |Movimentação de pelo menos uma fonte de luz|O alarme da luz se movimentando no teto do laboratório enquanto a energia não está restaurada é um exemplo de movimento de uma fonte de luz|
 |Pelo menos um objeto animado por meio de transformações geométricas|O ventilador e as portas do elevador da fase 2 são exemplos de objetos animados por meio de transformações geométricas|
@@ -43,7 +43,7 @@ Abaixo segue uma tabela que mostra os requisitos do trabalho e como eles foram c
 |Pelo menos um objeto com cor sólida|Pode-se citar as três máquinas da fase 2 como objetos com cor sólida|
 |Tipo de câmera livre (primeira ou terceira pessoa), desde que haja movimentação pelo ambiente|O jogo foi feito em primeira pessoa e o protagonista consegue se movimentar, livremente, pelo ambiente|
 |O jogo deve conter objetos 3D carregados a partir de arquivos OBJ|O jogo contém vários objetos 3D carregados a partir de arquivos OBJ, como o Walter White (tanto da fase 1, como da fase 2), a Van e o restaurante da fase 3|
-|É obrigatória a implementação própria de um leitor de arquivos OBJ|jnjf|
+|É obrigatória a implementação própria de um leitor de arquivos OBJ|Desenvolvimento de um leitor próprio no arquivo ModelosOBJ.js sem bibliotecas externas de carregamento de modelos|
 
 </div>
 
