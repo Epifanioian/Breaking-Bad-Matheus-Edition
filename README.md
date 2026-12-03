@@ -77,23 +77,24 @@ Abaixo segue uma tabela com os controles.
 ## Fase 3
 
 ## Organização do Projeto
-Abaixo segue a organização do projeto.
 
 ```text
-Trabalho 2 - Computação Gráfica/
-├── index.html
-├── README.md
-├── math.js
+TRABALHO 2 - COMPUTAÇÃO GRÁFICA/
+│
 ├── Breaking Bad_files/
+│   ├── ArmaFase3.js
 │   ├── CameraMouse.js
 │   ├── Cenario1.js
 │   ├── Cenario2.js
 │   ├── Cenario3.js
 │   ├── Cutscenes.js
 │   ├── Dialogos.js
+│   ├── DialogosFase3.js
 │   ├── DialogosLab.js
+│   ├── InimigosFase3.js
 │   ├── Menu.js
 │   └── ModelosOBJ.js
+│
 ├── modelos/
 │   ├── banco_saul/
 │   ├── bucket/
@@ -113,10 +114,41 @@ Trabalho 2 - Computação Gráfica/
 │   ├── van/
 │   ├── walter/
 │   └── walterLab/
-
+│
+├── Sons/
+│   ├── andarAreia.mp3
+│   ├── andarAsfalto.mp3
+│   ├── andarLaboratorio.mp3
+│   ├── avancarFala.wav
+│   ├── coletarItem.mp3
+│   ├── entregarItem.wav
+│   ├── ignicaoVan.mp3
+│   ├── somDisparo.mp3
+│   ├── somMaquina.mp3
+│   ├── trilhaCutscene.wav
+│   └── trilhaCutscene23.wav
+│
+├── Texturas/
+│   ├── areia.png
+│   ├── ceu.png
+│   ├── chaoArmazem.jpg
+│   ├── chaoLaboratorio.jpg
+│   └── paredeLaboratorio.jpg
+│
+├── breakingbad_logo.png
+├── cutscene12.png
+├── cutscene23.png
+├── derrotaFase2.png
+├── derrotaFase3.png
+├── gus2d.png
+├── saul2d.png
+├── vitoriaFase3.png
+├── walter2d.png
+├── index.html
+├── math.js
+└── README.md
 
 ```
-
 ## Tutorial de Compilação e Execução
 Abaixo segue o tutorial de compilação e execução.
 
