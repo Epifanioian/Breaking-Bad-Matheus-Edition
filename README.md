@@ -152,6 +152,14 @@ TRABALHO 2 - COMPUTAÇÃO GRÁFICA/
 ## Tutorial de Compilação e Execução
 Abaixo segue o tutorial de compilação e execução.
 
+1. Clone ou baixe o repositório do projeto pelo GitHub.
+2. Certifique-se de que o Python 3 está instalado no computador.
+3. Abra a pasta principal do projeto no VS Code.
+4. No terminal, execute o comando `py -m http.server 8000`.
+5. Acesse `http://localhost:8000/` pelo navegador para iniciar o jogo.
+
+O projeto utiliza JavaScript e WebGL, portanto não necessita de compilação prévia.
+
 ## Link para os Slides
 Abaixo segue o link para os slides. 
 
