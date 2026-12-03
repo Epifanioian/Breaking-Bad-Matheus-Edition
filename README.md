@@ -147,8 +147,9 @@ Na Fase 3, o protagonista deve falar com Saul que o avisa que os capangas do Gus
 </p>
 
 <p align="center">
-    <img src="https://github.com/user-attachments/assets/93c7f21c-3920-469e-98fa-144d612dd8b5" width="700" />
+    <img src="https://github.com/user-attachments/assets/af8c5e3f-5ee8-4f0a-9b8f-b3d044c237a4" width="700" />
 </p>
+
 
 
 ## Organização do Projeto
