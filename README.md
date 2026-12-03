@@ -94,6 +94,24 @@ Trabalho 2 - Computação Gráfica/
 │   ├── Menu.js
 │   └── ModelosOBJ.js
 ├── modelos/
+│   ├── banco_saul/
+│   ├── bucket/
+│   ├── carro_outro/
+│   ├── carro_saul/
+│   ├── cartao_saul/
+│   ├── frasco/
+│   ├── frascos/
+│   ├── gus/
+│   ├── mascara/
+│   ├── mesa_lab/
+│   ├── metilamina/
+│   ├── poste/
+│   ├── restaurante/
+│   ├── saul/
+│   ├── traje/
+│   ├── van/
+│   ├── walter/
+│   └── walterLab/
 
 
 ```
