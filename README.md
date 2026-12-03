@@ -83,6 +83,23 @@ Abaixo segue uma tabela com os controles.
 ## Fase 1
 Na Fase 1, o protagonista, inicialmente, fala com Walter White que pede para que ele colete alguns itens perdidos no deserto. Após Matheus coletar a máscara, o traje de proteção e o frasco de laboratório e depositá-los, Walter fala para o protagonista que eles devem ir para o laboratório. Abaixo há figuras que mostram a Van, o Walter e a máscara, como também há figuras que mostram o código responsável pelo desenho do cenário e pela mecânica de coleta de itens.
 
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/1534ec53-03c9-4e99-a7f2-c709c7129579" width="700" />
+</p>
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/2b837191-8a03-4dc9-ae36-81a73aff8d5d" width="700" />
+</p>
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/c348c0c1-923e-447d-93d2-f1d702dacadc" width="700" />
+</p>
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/7cab1799-2d62-46d8-b4e8-9a4b97df516d" width="700" />
+</p>
+
+
 ## Fase 2
 Na Fase 2, o protagonista começa falando com Walter que explica que Gus quer falar com ele, mas antes o protagonista deve ler alguns documentos na mesa. Após ler os documentos, Matheus fala com Gus e descobre que tem 50 segundos para reativar a energia do laboratório e escapar dele, a partir de um elevador. Para reativar a energia, o protagonista deve acionar as máquinas do laboratório na ordem correta, porém, para qual é a ordem, ele deve decifrar um quiz apresentado nos dois documentos, que está relacionado à ordem dos episódios da série.
 
