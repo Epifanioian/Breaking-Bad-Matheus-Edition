@@ -101,7 +101,7 @@ Na Fase 1, o protagonista, inicialmente, fala com Walter White que pede para que
 
 
 ## Fase 2
-Na Fase 2, o protagonista começa falando com Walter que explica que Gus quer falar com ele, mas antes o protagonista deve ler alguns documentos na mesa. Após ler os documentos, Matheus fala com Gus e descobre que tem 50 segundos para reativar a energia do laboratório e escapar dele, a partir de um elevador. Para reativar a energia, o protagonista deve acionar as máquinas do laboratório na ordem correta, porém, para qual é a ordem, ele deve decifrar um quiz apresentado nos dois documentos, que está relacionado à ordem dos episódios da série.
+Na Fase 2, o protagonista começa falando com Walter que explica que Gus quer falar com ele, mas antes o protagonista deve ler alguns documentos na mesa. Após ler os documentos, Matheus fala com Gus e descobre que tem 50 segundos para reativar a energia do laboratório e escapar dele, a partir de um elevador. Para reativar a energia, o protagonista deve acionar as máquinas do laboratório na ordem correta, porém, para qual é a ordem, ele deve decifrar um quiz apresentado nos dois documentos, que está relacionado à ordem dos episódios da série. Abaixo há figuras mostrando o Walter, o Gus, a mesa com os documentos, o balde e o cartão postal, os elementos do laboratório e a máquina de refrigeração. Além disso, há fotos mostrando os códigos da movimentação da fonte luminosa e da mecânica de ativar e de contabilizar as máquinas do laboratório.
 
 <p align="center">
     <img src="https://github.com/user-attachments/assets/adcee455-b32f-4bb1-b293-d4dffd24a25b" width="700" />
